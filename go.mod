@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/NETWAYS/go-check v1.0.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	github.com/spf13/cobra v1.10.2
 )
 
